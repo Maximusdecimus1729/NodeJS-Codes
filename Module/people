@@ -1,0 +1,10 @@
+let person1 = "John Doe";
+let person2 = "Jane Smith";
+let person3 = "Alice Johnson";
+
+
+module.exports = {
+  person1,
+  person2,
+  person3
+};
